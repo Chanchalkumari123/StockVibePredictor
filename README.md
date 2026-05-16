@@ -14,7 +14,7 @@
 
 <br/>
 
-[![Author](https://img.shields.io/badge/👨‍💻_Author-Dibakar-FF6B6B?style=for-the-badge&logo=github)](https://github.com/ThisIsDibakar)
+[![Author](https://img.shields.io/badge/👨‍💻_Author-Chanchal-FF6B6B?style=for-the-badge&logo=github)](https://github.com/ThisIsDibakar)
 [![License](https://img.shields.io/badge/📜_License-MIT-4ECDC4?style=for-the-badge)](LICENSE)
 [![Python](https://img.shields.io/badge/🐍_Python-3.11+-FFD93D?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![Django](https://img.shields.io/badge/🎯_Django-5.0-092E20?style=for-the-badge&logo=django)](https://djangoproject.com)
