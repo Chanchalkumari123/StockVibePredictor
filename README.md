@@ -297,7 +297,7 @@ sudo apt install redis-server
 
 ```bash
 # 📥 Clone the repository
-git clone https://github.com/DibVibe/StockVibePredictor.git
+git clone https://github.com/Chanchalkumari123/StockVibePredictor.git
 cd StockVibePredictor
 
 # 👀 Check you're in the right place
