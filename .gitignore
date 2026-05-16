@@ -1,0 +1,594 @@
+################################################################################
+# StockVibePredictor .gitignore
+#
+# A comprehensive gitignore for Python/Django backend with React/Node frontend
+# Includes ML model files, sensitive configs, and development artifacts
+#
+# Repository: https://github.com/YourUsername/StockVibePredictor
+# Last Updated: December 2024
+################################################################################
+
+# ==============================================================================
+# PYTHON & DJANGO
+# ==============================================================================
+
+# Python bytecode and optimization files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# C extensions
+*.so
+
+# Distribution and packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+*.egg
+*.whl
+MANIFEST
+
+# PyInstaller artifacts
+*.manifest
+*.spec
+
+# Package manager logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing and coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+.mutmut-cache
+.dmypy.json
+dmypy.json
+
+# Translations
+*.mo
+*.pot
+
+# Django specific
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+*.db
+*.sqlite
+*.sqlite3
+
+# Django static and media files
+staticfiles/
+static_root/
+media_root/
+media/
+static/admin/
+static/rest_framework/
+
+# Django migrations (comment out if you want to track them)
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# Flask/FastAPI
+instance/
+.webassets-cache
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+virtualenv/
+.python-version
+.pyenv
+
+# Package managers
+Pipfile.lock
+poetry.lock
+pdm.lock
+.pdm.toml
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+celerybeat-schedule.db
+
+# ==============================================================================
+# NODE.JS & FRONTEND
+# ==============================================================================
+
+# Dependencies
+node_modules/
+**/node_modules/
+Frontend/node_modules/
+frontend/node_modules/
+client/node_modules/
+jspm_packages/
+
+# Package manager locks (comment out if you want to track them)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.pnpm-store/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Build outputs
+Frontend/build/
+Frontend/dist/
+frontend/build/
+frontend/dist/
+client/build/
+client/dist/
+build/
+dist/
+out/
+.next/
+.nuxt/
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
+
+# Cache and temporary files
+.cache/
+.parcel-cache/
+.webpack/
+.sass-cache/
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Optional npm/yarn cache
+.npm
+.yarn-integrity
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# ESLint and Prettier
+.eslintcache
+.prettierignore
+
+# ==============================================================================
+# MACHINE LEARNING & DATA
+# ==============================================================================
+
+# Model files
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.model
+*.cbm
+*.tflite
+*.pb
+*.onnx
+*.safetensors
+*.bin
+*.npz
+*.npy
+
+# Model directories
+models/
+performance/
+checkpoints/
+saved_models/
+model_outputs/
+experiments/
+mlruns/
+
+# Data files (uncomment specific extensions as needed)
+# *.csv
+# *.parquet
+# *.feather
+# *.arrow
+# *.json
+# *.jsonl
+# *.xlsx
+# *.xls
+
+# Dataset directories
+data/raw/
+data/processed/
+data/interim/
+data/external/
+datasets/
+
+# ==============================================================================
+# ENVIRONMENT & CONFIGURATION
+# ==============================================================================
+
+# Environment variables
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+!.env.template
+
+# Secrets and credentials
+.secret_key
+secrets.json
+credentials.json
+config.ini
+settings.ini
+*.key
+*.pem
+*.cert
+*.crt
+service-account.json
+firebase-adminsdk.json
+
+# Configuration overrides
+local.settings.json
+appsettings.Development.json
+appsettings.Local.json
+
+# ==============================================================================
+# DATABASES & STORAGE
+# ==============================================================================
+
+# SQLite
+*.sqlite
+*.sqlite3
+*.db
+*.db3
+*.s3db
+*.sl3
+
+# Redis
+*.rdb
+dump.rdb
+appendonly.aof
+
+# PostgreSQL
+*.pgsql
+
+# MongoDB
+*.bson
+
+# Database backups
+*.sql
+*.dump
+*.bak
+*.backup
+
+# ==============================================================================
+# IDE & EDITORS
+# ==============================================================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+.history/
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.\#*
+.org-id-locations
+*_flymake.*
+*_archive
+
+# Others
+.project
+.metadata
+.settings/
+*.komodoproject
+.komodotools
+.brackets.json
+nbproject/
+
+# ==============================================================================
+# OPERATING SYSTEMS
+# ==============================================================================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+Icon?
+.DocumentRevisions-V100
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+.directory
+.Trash-*
+.nfs*
+
+# ==============================================================================
+# DOCKER & CONTAINERS
+# ==============================================================================
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+docker-compose.local.yml
+Dockerfile.local
+
+# Kubernetes
+*.kubeconfig
+kubeconfig
+
+# ==============================================================================
+# LOGS & MONITORING
+# ==============================================================================
+
+# Log files (uncomment if you want to ignore all logs)
+# *.log
+# *.log.*
+# logs/
+# log/
+
+# Specific log types
+error.log
+access.log
+debug.log
+*.error.log
+*.access.log
+
+# Monitoring and profiling
+.prof
+*.prof
+*.pstats
+.monitor/
+profiling/
+
+# ==============================================================================
+# TESTING & QA
+# ==============================================================================
+
+# Test results
+test-results/
+playwright-report/
+playwright/.cache/
+test-output/
+allure-results/
+allure-report/
+
+# API Testing
+Postman/Tests/results/
+postman/environments/*_local.json
+postman/environments/*_secrets.json
+newman/
+*.test-results.json
+*.html
+
+# Load testing
+artillery_report*.json
+k6_results/
+
+# ==============================================================================
+# DOCUMENTATION
+# ==============================================================================
+
+# Documentation builds
+docs/_build/
+docs/*.html
+site/
+_book/
+.docusaurus/
+
+# API documentation
+swagger-ui/
+redoc-static.html
+
+# ==============================================================================
+# TEMPORARY FILES & DIRECTORIES
+# ==============================================================================
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*~
+.#*
+\#*#
+
+# Temporary directories
+temp/
+tmp/
+.tmp/
+.temp/
+cache/
+.cache/
+
+# ==============================================================================
+# PROJECT SPECIFIC
+# ==============================================================================
+
+# StockVibePredictor specific
+stock_model.pkl
+universal_model_*.pkl
+*_model.pkl
+performance_cache.json
+prediction_cache.json
+
+# Sensitive project files
+StockTradingData/
+TradingHistory/
+UserPortfolios/
+BacktestResults/
+
+# Development databases
+development.db
+test.db
+
+# Local development
+local/
+.local/
+dev/
+development/
+sandbox/
+
+# Deployment artifacts
+deploy/
+deployment/
+releases/
+
+# ==============================================================================
+# MISCELLANEOUS
+# ==============================================================================
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Output files
+output/
+outputs/
+results/
+reports/
+
+# Webpack
+webpack-stats.json
+webpack-bundle-analyzer/
+
+# Parcel
+.parcel-cache/
+
+# Gatsby
+.cache/
+public/
+
+# Certificates (be careful with this)
+*.p12
+*.pfx
+
+# ==============================================================================
+# EXCEPTIONS (Files to explicitly track)
+# ==============================================================================
+
+# Keep these files
+!.gitignore
+!.gitkeep
+!.editorconfig
+!.prettierrc
+!.eslintrc
+!README.md
+!LICENSE
+!requirements.txt
+!package.json
+!docker-compose.yml
+!Dockerfile
+!.github/
+!.gitlab-ci.yml
+!.travis.yml
+
+# Keep initialization files
+!**/__init__.py
+!**/migrations/__init__.py
+
+# Keep example/template files
+!*.example
+!*.template
+!*.sample
+
+################################################################################
+# End of .gitignore
+#
+# Remember to:
+# 1. Review and uncomment sections based on your project needs ...
+# 2. Add project-specific patterns as your project grows ...
+# 3. Use .gitkeep files to track empty directories ...
+# 4. Consider using git-secret or git-crypt for sensitive files that must be tracked ...
+################################################################################
