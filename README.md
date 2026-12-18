@@ -1,51 +1,67 @@
-<div align="center">
+﻿<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=300&section=header&text=StockVibePredictor&fontSize=90&animation=fadeIn&fontAlignY=35&desc=AI-Powered%20Stock%20Market%20Prediction%20System&descAlignY=51&descAlign=62" alt="header" />
 
 <br/>
 
-![StockVibe Banner](https://img.shields.io/badge/🚀_StockVibePredictor-AI_Powered_Trading-FF6B6B?style=for-the-badge&labelColor=4ECDC4&color=45B7D1)
+![StockVibe Banner](https://img.shields.io/badge/ðŸš€_StockVibePredictor-AI_Powered_Trading-FF6B6B?style=for-the-badge&labelColor=4ECDC4&color=45B7D1)
 
-# 📊 **StockVibePredictor**
+# ðŸ“Š **StockVibePredictor**
 
-### _🤖 Where AI Meets Wall Street 🏦_
+### _ðŸ¤– Where AI Meets Wall Street ðŸ¦_
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=45B7D1&center=true&vCenter=true&width=600&lines=Full-Stack+ML+Trading+Platform+🤖;Real-Time+Stock+Predictions+📈;Built+with+Django+%2B+React+⚛️;Powered+by+Random+Forest+AI+🌲" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=45B7D1&center=true&vCenter=true&width=600&lines=Full-Stack+ML+Trading+Platform+ðŸ¤–;Real-Time+Stock+Predictions+ðŸ“ˆ;Built+with+Django+%2B+React+âš›ï¸;Powered+by+Random+Forest+AI+ðŸŒ²" alt="Typing SVG" />
 
 <br/>
 
-[![Author](https://img.shields.io/badge/👨‍💻_Author-Chanchal-FF6B6B?style=for-the-badge&logo=github)](https://github.com/ThisIsDibakar)
-[![License](https://img.shields.io/badge/📜_License-MIT-4ECDC4?style=for-the-badge)](LICENSE)
-[![Python](https://img.shields.io/badge/🐍_Python-3.11+-FFD93D?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![Django](https://img.shields.io/badge/🎯_Django-5.0-092E20?style=for-the-badge&logo=django)](https://djangoproject.com)
-[![React](https://img.shields.io/badge/⚛️_React-18.0-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org)
-[![Redis](https://img.shields.io/badge/🔥_Redis-Cache-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io)
-[![ML](https://img.shields.io/badge/🧠_ML-Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
-[![Status](https://img.shields.io/badge/🔥_Status-Active-success?style=for-the-badge)](https://github.com/dibakar/StockVibePredictor)
+[![Author](https://img.shields.io/badge/ðŸ‘¨â€ðŸ’»_Author-Chanchal-Kumari-FF6B6B?style=for-the-badge&logo=github)](https://github.com/Chanchalkumari123)
+[![License](https://img.shields.io/badge/ðŸ“œ_License-MIT_claimed_no_LICENSE_file-lightgrey?style=for-the-badge)](#)
+[![Python](https://img.shields.io/badge/ðŸ_Python-3.11+-FFD93D?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![Django](https://img.shields.io/badge/ðŸŽ¯_Django-5.0-092E20?style=for-the-badge&logo=django)](https://djangoproject.com)
+[![React](https://img.shields.io/badge/âš›ï¸_React-18.0-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org)
+[![Redis](https://img.shields.io/badge/ðŸ”¥_Redis-Cache-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io)
+[![ML](https://img.shields.io/badge/ðŸ§ _ML-Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
+[![Status](https://img.shields.io/badge/ðŸ”¥_Status-Active-success?style=for-the-badge)](https://github.com/Chanchalkumari123/StockVibePredictor)
 
 <br/>
 
 <pre align="center">
-╔═══════════════════════════════════════════════════════════════╗
-║  🎯 AI-Powered Stock Market Prediction System                ║
-║  📅 Created with ❤️ • August 2025                            ║
-║  🚀 Full-Stack Machine Learning Web Application              ║
-╚═══════════════════════════════════════════════════════════════╝
+â•”â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•—
+â•‘  ðŸŽ¯ AI-Powered Stock Market Prediction System                â•‘
+â•‘  ðŸ“… Created with â¤ï¸ â€¢ August 2025                            â•‘
+â•‘  ðŸš€ Full-Stack Machine Learning Web Application              â•‘
+â•šâ•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
 </pre>
 
 </div>
 
 ---
 
+## Repository status (Task 06)
+
+This repository is a **revived college prototype**, not a production trading platform.
+No real capital, brokerage, wallet, or payment code is active.
+
+| Status           | Meaning                                                                                                                                                                          |
+| :--------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **CURRENT**      | Demonstrated locally: Django API under `api/`, CRA/CRACO React app under `ui/`, SQLite (`api/db.sqlite3`), live yfinance chart/company data, Newman API regression (`postman/`). |
+| **EXPERIMENTAL** | Prediction endpoints exist but currently load **import-generated fallback `.pkl` files**, not independently trained artifacts.                                                   |
+| **UNVERIFIED**   | Historical accuracy numbers, Redis-as-required, Next.js, Docker/Heroku/Vercel, production auth, and rate-limit/SLA claims.                                                       |
+| **PLANNED**      | Investment-management platform direction in `docs/PRODUCT-VISION.md`. Live execution remains disabled.                                                                           |
+
+Authoritative structure and facts: [`docs/README.md`](docs/README.md), [`docs/RUNTIME-BASELINE.md`](docs/RUNTIME-BASELINE.md), [`docs/CLEANUP-REGISTER.md`](docs/CLEANUP-REGISTER.md).
+
+---
+
 <div align="center">
 
-## 🧩 **Built With**
+## ðŸ§© **Built With**
 
 <table>
 <tr>
 <td align="center" width="33%">
 
-### 🧠 **Machine Learning**
+### ðŸ§  **Machine Learning**
 
 ![TensorFlow](https://img.shields.io/badge/Random_Forest-217346?style=flat-square&logo=forest&logoColor=white)
 ![Scikit](https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
@@ -54,7 +70,7 @@
 </td>
 <td align="center" width="33%">
 
-### ⚙️ **Backend**
+### âš™ï¸ **Backend**
 
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -63,10 +79,10 @@
 </td>
 <td align="center" width="33%">
 
-### 🎨 **Frontend**
+### ðŸŽ¨ **Frontend**
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![CRA](https://img.shields.io/badge/Create_React_App-CRACO-09D3AC?style=flat-square)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
 
 </td>
@@ -79,37 +95,37 @@
 
 <div align="center">
 
-## ✨ **Key Features**
+## âœ¨ **Key Features**
 
 </div>
 
-| Feature                       | Description                                                                              |
-| :---------------------------- | :--------------------------------------------------------------------------------------- |
-| 🔄 **Real-Time Market Data**  | Integration with Yahoo Finance (yfinance) API for accurate, up-to-date stock information |
-| 🤖 **ML-Powered Predictions** | Trained on historical stock data with technical indicators (RSI, Moving Averages, etc.)  |
-| 📈 **Interactive Visuals**    | Uses Chart.js on the frontend to display trends and predictions                          |
-| 🔌 **RESTful API**            | Comprehensive backend API for data retrieval and predictions                             |
-| 📱 **Responsive Design**      | Modern, mobile-first frontend interface                                                  |
+| Feature                                   | Status       | Description                                                                                                                                                |
+| :---------------------------------------- | :----------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ðŸ”„ **Market data**                        | CURRENT      | Chart/company endpoints use yfinance locally.                                                                                                              |
+| ðŸ¤– **Predictions**                        | EXPERIMENTAL | Endpoints exist; they currently load import-generated fallback `.pkl` files, not independently trained models. Historical accuracy numbers are UNVERIFIED. |
+| ðŸ“ˆ **Charts**                             | CURRENT      | Chart.js in the CRA frontend.                                                                                                                              |
+| ðŸ”Œ **REST API**                           | CURRENT      | Django REST routes in `api/app/StockPredict/urls.py`. Canonical regression: `postman/`.                                                                   |
+| ðŸ’° **Live trading / brokerage / wallets** | NOT PRESENT  | Intentionally disabled. `/trading/real/` is a stub.                                                                                                        |
 
 ---
 
 <div align="center">
 
-## 🛠️ **Technology Stack**
+## ðŸ› ï¸ **Technology Stack**
 
-<img src="https://skillicons.dev/icons?i=python,django,react,nextjs,redis,sklearn,nodejs,postgres,docker,git&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,django,react,nodejs,git&theme=dark" />
 
 <br/>
 
-| **Layer**          | **Technology**                     | **Purpose**                         |
-| :----------------- | :--------------------------------- | :---------------------------------- |
-| 🎨 **Frontend**    | `React` + `Next.js` + `Chart.js`   | Interactive UI & Data Visualization |
-| ⚙️ **Backend**     | `Django` + `Django REST Framework` | API & Business Logic                |
-| 🧠 **ML Model**    | `Scikit-learn` (Random Forest)     | Stock Price Predictions             |
-| 📊 **Data Source** | `Yahoo Finance API`                | Real-time Market Data               |
-| 💾 **Database**    | `SQLite` / `PostgreSQL`            | Data Persistence                    |
-| 🔥 **Cache**       | `Redis`                            | High-Performance Caching            |
-| 🚀 **Deployment**  | `Heroku` + `Vercel`                | Production Hosting                  |
+| **Layer**          | **Technology**                                                               | **Status**                                                |
+| :----------------- | :--------------------------------------------------------------------------- | :-------------------------------------------------------- |
+| ðŸŽ¨ **Frontend**    | React 18 + CRA (`react-scripts` 5) + CRACO + Chart.js                        | **CURRENT**                                               |
+| âš™ï¸ **Backend**     | Django 5.x + Django REST Framework                                           | **CURRENT**                                               |
+| ðŸ§  **ML**          | scikit-learn VotingClassifier / Random Forest in `api/app/api/scripts/TrainModel.py` | **EXPERIMENTAL** â€” no genuine trained artifacts on disk   |
+| ðŸ“Š **Data Source** | yfinance                                                                     | **CURRENT** for chart/company endpoints                   |
+| ðŸ’¾ **Database**    | SQLite (`api/db.sqlite3`)                                                    | **CURRENT** local baseline; MongoDB is **PLANNED**        |
+| ðŸ”¥ **Cache**       | Redis (optional in settings)                                                 | **UNVERIFIED** as a required runtime                      |
+| ðŸš€ **Deployment**  | none in this repository                                                      | **PLANNED** â€” no Dockerfile, compose file, or CI workflow |
 
 </div>
 
@@ -117,131 +133,91 @@
 
 <div align="center">
 
-## 📦 **Project Architecture**
+## ðŸ“¦ **Project Architecture**
 
 </div>
 
 <details>
-<summary><b>🗂️ Click to Expand Full Project Structure</b></summary>
+<summary><b>ðŸ—‚ï¸ Click to Expand Full Project Structure</b></summary>
 
-```bash
-🏗️ StockVibePredictor/
-│
-├── 📁 Backend/
-│   ├── 🔧 StockVibePredictor/
-│   │   ├── __init__.py
-│   │   ├── asgi.py
-│   │   ├── settings.py
-│   │   ├── urls.py
-│   │   └── wsgi.py
-│   │
-│   ├── 📱 Apps/
-│   │   ├── StockPredict/
-│   │   │   ├── __init__.py
-│   │   │   ├── admin.py
-│   │   │   ├── apps.py
-│   │   │   ├── CheckPath.py
-│   │   │   ├── CompanyEssentials.py
-│   │   │   ├── middleware.py
-│   │   │   ├── models.py
-│   │   │   ├── tests.py
-│   │   │   ├── urls.py
-│   │   │   └── views.py
-│   │   ├── Future_App_01/
-│   │   └── Future_App_02/
-│   │
-│   ├── 📊 Logs/
-│   │   ├── ModelTraining.log
-│   │   ├── StockPredict.log
-│   │   └── TrainingErrors.log
-│   │
-│   ├── 🧠 Scripts/
-│   │   ├── Models/
-│   │   ├── Performance/
-│   │   └── TrainModel.py
-│   │
-│   ├── 🎨 Templates/
-│   │   ├── base.html
-│   │   └── index.html
-│   │
-│   ├── 🎭 Static/
-│   │   ├── Css/
-│   │   ├── Js/
-│   │   └── Images/
-│   │
-│   ├── 📸 Media/
-│   ├── ⚙️ Config/
-│   ├── 🛠️ Utils/
-│   ├── 📜 Scripts/
-│   │
-│   ├── 📦 manage.py
-│   ├── 🦾 setup.py
-│   ├── 📋 requirements.txt
-│   ├── 🐳 Dockerfile
-│   └── 🔧 docker-compose.yml
-│
-├── 🎨 Frontend/
-│   ├── 📱 Apps/
-│   │   └── Dashboard/
-│   ├── 🌐 Public/
-│   │   ├── favicon.ico
-│   │   └── index.html
-│   ├── 💻 Src/
-│   │   ├── Components/
-│   │   ├── Database/
-│   │   ├── App.css
-│   │   ├── App.js
-│   │   └── index.js
-│   ├── 📦 package.json
-│   ├── ⚙️ craco.config.js
-│   └── ⚙️ webpack.config.js
-│
-├── 🧪 Tests/
-│   ├── Backend/
-│   ├── e2e/
-│   ├── integration/
-│   ├── unit/
-│   └── setupTests.js
-│
-├── 🏤 Postman/
-│   ├── Collections/
-│   ├── Environments/
-│   ├── Examples/
-│   ├── Scripts/
-│   ├── Tests/
-│   └── README.md
-│
-├── 📚 Docs/
-│   ├── API.md
-│   ├── CHANGELOG.md
-│   ├── Endpoints.json
-│   └── Migration-Notes.md
-│
-├── 🚀 Deployment/
-├── 🔒 Security/
-├── 🔄 CI-CD/
-│
-├── 🔧 .gitconfig
-└── 🔧 .gitignore
-├── 📜 LICENSE
-└── 👨‍✈️ AUTHORS.md
-└── 🪖 pyproject.toml
-└── 📖 README.md
+```text
+StockVibePredictor/
+â”œâ”€â”€ api/                         # Django 5 + DRF application
+â”‚   â”œâ”€â”€ StockVibePredictor/       # settings, urls, wsgi/asgi
+â”‚   â”œâ”€â”€ app/StockPredict/        # models, views, urls, CompanyEssentials
+â”‚   â”œâ”€â”€ app/api/scripts/          # TrainModel.py + model artifacts (gitignored)
+â”‚   â”œâ”€â”€ app/api/logs/             # runtime logs (gitignored)
+â”‚   â”œâ”€â”€ Makefile                  # backend commands
+â”‚   â”œâ”€â”€ manage.py
+â”‚   â””â”€â”€ requirements.txt
+â”œâ”€â”€ ui/                          # Create React App + CRACO
+â”‚   â”œâ”€â”€ public/
+â”‚   â”œâ”€â”€ src/                       # JSX components under src/components/js/
+â”‚   â”œâ”€â”€ craco.config.js
+â”‚   â”œâ”€â”€ Makefile                  # frontend commands
+â”‚   â””â”€â”€ package.json
+â”œâ”€â”€ docs/                        # current + historical documentation
+â”‚   â”œâ”€â”€ README.md                  # documentation index
+â”‚   â”œâ”€â”€ CLEANUP-REGISTER.md        # Task 05â€“07 cleanup decisions
+â”‚   â”œâ”€â”€ RUNTIME-BASELINE.md
+â”‚   â””â”€â”€ archive/                   # college PDFs (historical)
+â”œâ”€â”€ tests/                       # Jest unit/integration + ad-hoc Python scripts
+â”‚   â”œâ”€â”€ backend/
+â”‚   â”œâ”€â”€ e2e/
+â”‚   â”œâ”€â”€ integration/
+â”‚   â”œâ”€â”€ unit/
+â”‚   â””â”€â”€ SetupTests.jsx
+â”œâ”€â”€ postman/                     # Newman API regression (retained)
+â”‚   â”œâ”€â”€ Collections/
+â”‚   â”œâ”€â”€ Environments/
+â”‚   â”œâ”€â”€ Examples/
+â”‚   â”œâ”€â”€ Scripts/
+â”‚   â””â”€â”€ README.md
+â”œâ”€â”€ .gitignore
+â”œâ”€â”€ AUTHORS.md
+â”œâ”€â”€ Makefile                     # root orchestrator (delegates to api/ and ui/)
+â”œâ”€â”€ pyproject.toml               # packaging + pytest config
+â””â”€â”€ README.md
 ```
+
+**Not in this tree (intentionally):** `LICENSE` (MIT is claimed in badges/metadata but no license file exists), Docker/compose, CI workflows, `.github/` (removed in Task 08), `Deployment/`, `Security/`, `ui/Apps/Dashboard`, `api/setup.py`. Runtime artifacts such as `api/.venv/`, `ui/node_modules/`, `api/db.sqlite3`, logs, and fallback `*.pkl` models are gitignored, not source.
 
 </details>
 
+### Make commands
+
+The repository now has a three-level Makefile system: the root `Makefile` orchestrates, `api/Makefile` owns backend/Django commands, and `ui/Makefile` owns frontend/React commands (architecture adopted from SHADE-ai/VisionCore).
+
+```bash
+make help            # list root targets (delegation map)
+make install         # backend deps (api/.venv) + frontend deps
+make setup           # install + apply database migrations
+make dev             # backend (127.0.0.1:8000) + frontend (3000) together
+make check           # Django system checks
+make test            # backend suite + Jest suite
+make build           # frontend production bundle (ui/build/)
+make api-regression  # Newman API regression (backend must be running)
+make logs            # tail the backend log
+make status          # backend/frontend readiness
+make stop            # stop dev servers on ports 8000/3000
+make clean           # SAFE cleanup: caches, ui/node_modules/, ui/build/ only
+```
+
+`make clean` never touches `api/.env`, `api/db.sqlite3`, `api/app/api/logs/`, `api/app/api/scripts/` (models/performance/validation), source code, or Git metadata.
+
+Backend- and frontend-specific targets live in `api/Makefile` and `ui/Makefile` â€” run `make help` inside those directories.
+
 ---
 
 <div align="center">
 
-## 💻 **Code Standards**
+## ðŸ’» **Code Standards**
 
 | Language          | Standards            | Tools                     |
 | :---------------- | :------------------- | :------------------------ |
-| 🐍 **Python**     | PEP 8, Type Hints    | `flake8`, `black`, `mypy` |
-| 📜 **JavaScript** | ESLint Configuration | `eslint`, `prettier`      |
-| 🔄 **Git**        | Conventional Commits | `commitizen`, `husky`     |
+| ðŸ **Python**     | PEP 8, Type Hints    | `flake8`, `black`, `mypy` |
+| ðŸ“œ **JavaScript** | ESLint Configuration | `eslint`, `prettier`      |
+| ðŸ”„ **Git**        | Conventional Commits | `commitizen`, `husky`     |
 
 </div>
 
@@ -249,19 +225,19 @@
 
 <div align="center">
 
-# 🚀 **COMPLETE SETUP & RUNNING GUIDE**
+# ðŸš€ **COMPLETE SETUP & RUNNING GUIDE**
 
 </div>
 
-## 📋 **Prerequisites Installation**
+## ðŸ“‹ **Prerequisites Installation**
 
 <details>
-<summary><b>🔧 Click to View Installation Commands</b></summary>
+<summary><b>ðŸ”§ Click to View Installation Commands</b></summary>
 
 ### **Install Required Software First:**
 
 ```bash
-# 🐍 Install Python 3.8+
+# ðŸ Install Python 3.8+
 # Mac:
 brew install python@3.11
 
@@ -270,7 +246,7 @@ brew install python@3.11
 sudo apt update
 sudo apt install python3.11 python3-pip
 
-# 📦 Install Node.js (for frontend)
+# ðŸ“¦ Install Node.js (for frontend)
 # Mac:
 brew install node
 
@@ -279,7 +255,7 @@ brew install node
 curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
 sudo apt-get install -y nodejs
 
-# 🔥 Install Redis
+# ðŸ”¥ Install Redis
 # Mac:
 brew install redis
 
@@ -293,287 +269,285 @@ sudo apt install redis-server
 
 ---
 
-## 🔻 **Step 1: Clone & Setup Project**
+## ðŸ”» **Step 1: Clone & Setup Project**
 
 ```bash
-# 📥 Clone the repository
+# ðŸ“¥ Clone the repository
 git clone https://github.com/Chanchalkumari123/StockVibePredictor.git
 cd StockVibePredictor
 
-# 👀 Check you're in the right place
+# ðŸ‘€ Check you're in the right place
 ls
-# You should see: Backend, Frontend, README.md, etc...
+# You should see: api/, ui/, docs/, tests/, postman/, README.md, etc...
 ```
 
 ---
 
-## 🔴 **Step 2: Start Redis Server** _(IMPORTANT!)_
+## ðŸ”´ **Step 2: Redis (OPTIONAL / UNVERIFIED)**
 
-<div align="center">
-
-⚠️ **CRITICAL: Redis Must Be Running First!** ⚠️
-
-</div>
+Local Task 02â€“04 baselines ran Django against SQLite **without Redis as a required service**. Redis is listed in settings; treat it as optional unless you are specifically exercising cache endpoints.
 
 ```bash
-# 🖥️ Terminal 1 - Start Redis:
+# ðŸ–¥ï¸ Terminal 1 - Start Redis:
 # Mac/Linux:
 redis-server
 
 # Windows:
 redis-server.exe
 
-# ✅ You should see:
+# âœ… You should see:
 # - Ready to accept connections
 # - The server is now ready to accept connections on port 6379
 
-# 🧪 Verify Redis is Running (Optional):
+# ðŸ§ª Verify Redis is Running (Optional):
 # In another terminal:
 redis-cli ping
 # Should return: PONG
 ```
 
-> ⚠️ **KEEP THIS TERMINAL OPEN** - Redis must stay running!
+> âš ï¸ **KEEP THIS TERMINAL OPEN** - Redis must stay running!
 
 ---
 
-## ⚙️ **Step 3: Backend Setup (Django)**
+## âš™ï¸ **Step 3: Backend Setup (Django)**
 
-### **🐍 Terminal 2 - Backend Setup:**
+### **ðŸ Terminal 2 - Backend Setup:**
 
 ```bash
-# 📂 Navigate to project
+# ðŸ“‚ Navigate to project
 cd StockVibePredictor
 
-# 🌟 Create virtual environment
+# ðŸŒŸ Create virtual environment
 python -m venv venv
 
-# 🔌 Activate environment
+# ðŸ”Œ Activate environment
 # Mac/Linux:
 source venv/bin/activate
 
 # Windows:
 venv\Scripts\activate
 
-# ✅ You should see (venv) in your terminal prompt
+# âœ… You should see (venv) in your terminal prompt
 ```
 
-### **📦 Install Python Dependencies:**
+### **ðŸ“¦ Install Python Dependencies:**
 
 ```bash
-# 📥 Install all dependencies
-pip install -r requirements.txt
+# ðŸ“¥ Install all dependencies
+pip install -r api/requirements.txt
 ```
 
-### **🔧 Setup Django Backend:**
+### **ðŸ”§ Setup Django Backend:**
 
 ```bash
-# 📂 Navigate to Backend
-cd Backend
+# ðŸ“‚ Navigate to api/
+cd api
 
-# 🔐 Create .env file for settings
+# ðŸ” Create .env file for settings
 echo "DEBUG=True" > .env
 echo "SECRET_KEY=your-secret-key-here" >> .env
 echo "REDIS_URL=redis://localhost:6379/0" >> .env
 
-# 🗄️ Run migrations
+# ðŸ—„ï¸ Run migrations
 python manage.py migrate
 python manage.py makemigrations StockPredict
 python manage.py migrate
 
-# 👤 Create superuser (optional, for admin panel)
+# ðŸ‘¤ Create superuser (optional, for admin panel)
 python manage.py createsuperuser
 
-# 📁 Collect static files
+# ðŸ“ Collect static files
 python manage.py collectstatic --noinput
 ```
 
-> 📝 **NOTE:** For Django-Secret-Key, contact the Owner
+> ðŸ“ **NOTE:** For Django-Secret-Key, contact the Owner
 
-### **🚀 Start Django Server:**
+### **ðŸš€ Start Django Server:**
 
 ```bash
-# 🎯 Make sure you're in Backend directory
+# ðŸŽ¯ Make sure you're in the api/ directory
 python manage.py runserver
 
-# ✅ You should see:
+# âœ… You should see:
 # Starting development server at http://127.0.0.1:8000/
 # Quit the server with CONTROL-C.
 ```
 
 <div align="center">
 
-✅ **Backend is running at:** http://127.0.0.1:8000
-⚠️ **KEEP THIS TERMINAL OPEN!**
+âœ… **Backend is running at:** http://127.0.0.1:8000
+âš ï¸ **KEEP THIS TERMINAL OPEN!**
 
 </div>
 
 ---
 
-## 🧠 **Step 4: Train ML Models**
+## ðŸ§  **Step 4: Train ML Models (UNVERIFIED / HISTORICAL)**
 
-### **🤖 Terminal 3 - Model Training:**
+There are **no independently trained model artifacts** in git. Importing `views.py` can persist dummy `universal_model_*.pkl` files under gitignored `api/app/api/scripts/Models/`. Those files are **not** a training success. The commands and accuracy numbers below are leftover college-era README copy and must not be treated as a current baseline.
+
+### **ðŸ¤– Terminal 3 - Model Training:**
 
 ```bash
-# 📂 Navigate to Scripts directory
-cd StockVibePredictor/Backend/Scripts
+# ðŸ“‚ Navigate to Scripts directory
+cd StockVibePredictor/api/app/api/scripts
 
-# 🔌 Activate virtual environment (if not already active)
-# Mac/Linux:
-source ../../venv/bin/activate
+# ðŸ”Œ Activate virtual environment (if not already active)
+# Mac/Linux (canonical backend venv lives at api/.venv â€” Task 08):
+source ../../../.venv/bin/activate
 # Windows:
-..\..\venv\Scripts\activate
+..\..\..\.venv\Scripts\activate
 
-# 🎯 Train models - Smart modes available (v5.0 ENHANCED):
+# ðŸŽ¯ Train models - Smart modes available (v5.0 ENHANCED):
 
-# 🚀 RECOMMENDED: Essential training with validation
+# ðŸš€ RECOMMENDED: Essential training with validation
 python TrainModel.py essential
 # Trains: 1d, 1w, 1mo, 1y with pre-flight validation
 # Features: Auto-validation, retry logic, quality scoring
 # Duration: ~20-30 mins, Success rate: 99%+
 
-# ⚡ Quick training (fastest)
+# âš¡ Quick training (fastest)
 python TrainModel.py minimal
 # Trains: 1d, 1w, 1mo (covers 60% of use cases, ~10-15 mins)
 
-# 📈 Extended training (thorough)
+# ðŸ“ˆ Extended training (thorough)
 python TrainModel.py extended
 # Trains: 1d, 5d, 1w, 1mo, 3mo, 1y (covers 95% of use cases, ~45-60 mins)
 
-# 🏆 Complete training (everything)
+# ðŸ† Complete training (everything)
 python TrainModel.py complete
 # Trains: All 9 timeframes (100% coverage, ~90-120 mins)
 
-# 🔧 Skip validation for faster start (not recommended)
+# ðŸ”§ Skip validation for faster start (not recommended)
 python TrainModel.py essential --no-validate
 
-# 🤖 Use different model type
+# ðŸ¤– Use different model type
 python TrainModel.py essential --model-type random_forest
 ```
 
-### **🔧 Additional Training Options:**
+### **ðŸ”§ Additional Training Options:**
 
 ```bash
-# 🔍 Pre-Training Validation
+# ðŸ” Pre-Training Validation
 python TrainModel.py validate
 # Validates all timeframe configurations before training
 # Checks: Data availability, API connectivity, minimum samples
 # Creates: validation report in Validation/ folder
 
-# 🏥 System Health Check
+# ðŸ¥ System Health Check
 python TrainModel.py health
 # Comprehensive system diagnostics:
-# ✓ Directory structure
-# ✓ Dependencies installed
-# ✓ API connectivity
-# ✓ Model inventory
+# âœ“ Directory structure
+# âœ“ Dependencies installed
+# âœ“ API connectivity
+# âœ“ Model inventory
 
-# 🧹 Model Cleanup
+# ðŸ§¹ Model Cleanup
 python TrainModel.py cleanup
 # Removes old model versions, keeps latest 3
 python TrainModel.py cleanup --keep-models 5  # Keep latest 5
 
-# 📤 Export Model Metadata
+# ðŸ“¤ Export Model Metadata
 python TrainModel.py export
 # Exports comprehensive model metadata to JSON
 # Includes: versions, accuracy, training time, file sizes
 
-# 🧪 Test Specific Timeframe
+# ðŸ§ª Test Specific Timeframe
 python TrainModel.py test 5d
 # Tests data fetching for specific timeframe
 # Shows: Data points, quality score, issues
 
-# 🎯 Train Single Model with Options
+# ðŸŽ¯ Train Single Model with Options
 python TrainModel.py single AAPL 1mo
 python TrainModel.py single AAPL 1mo --model-type random_forest
 
-# 🏃 Performance Benchmark
+# ðŸƒ Performance Benchmark
 python TrainModel.py benchmark
 # Quick benchmark on key models
 # Shows: Training time, accuracy, performance
 ```
 
-### **📊 Progress Monitoring:**
+### **ðŸ“Š Progress Monitoring:**
 
 ```bash
-# 📊 You'll see enhanced progress logs:
+# ðŸ“Š You'll see enhanced progress logs:
 ========================================================================
-🚀 STOCKVIBEPREDICTOR MODEL TRAINING SYSTEM v5.0
-📅 Build Date: 2024-08-20
+ðŸš€ STOCKVIBEPREDICTOR MODEL TRAINING SYSTEM v5.0
+ðŸ“… Build Date: 2024-08-20
 ========================================================================
-📋 Running pre-training validation...
-🔍 VALIDATING TIMEFRAME CONFIGURATIONS
-  ✅ PASS 1d: 721 samples
-  ✅ PASS 5d: 320 samples (fixed!)
-  ✅ PASS 1w: 65 samples
-📊 Validation Summary: 9/9 timeframes valid
+ðŸ“‹ Running pre-training validation...
+ðŸ” VALIDATING TIMEFRAME CONFIGURATIONS
+  âœ… PASS 1d: 721 samples
+  âœ… PASS 5d: 320 samples (fixed!)
+  âœ… PASS 1w: 65 samples
+ðŸ“Š Validation Summary: 9/9 timeframes valid
 
-🎯 Training Mode: essential
-⏱️ Timeframes: ['1d', '1w', '1mo', '1y']
-🤖 Model Type: ensemble
+ðŸŽ¯ Training Mode: essential
+â±ï¸ Timeframes: ['1d', '1w', '1mo', '1y']
+ðŸ¤– Model Type: ensemble
 
-📊 PHASE 1: TRAINING UNIVERSAL MODELS
-✅ Universal 1d: Success (Accuracy: 52.56%)
-✅ Universal 1w: Success (Accuracy: 54.02%)
+ðŸ“Š PHASE 1: TRAINING UNIVERSAL MODELS
+âœ… Universal 1d: Success (Accuracy: 52.56%)
+âœ… Universal 1w: Success (Accuracy: 54.02%)
 
-🏢 PHASE 2: TRAINING INDIVIDUAL STOCK MODELS
-🏷️ Category: mega_cap_tech
-📊 Stocks: ['AAPL', 'GOOGL', 'MSFT', 'AMZN', 'META']
+ðŸ¢ PHASE 2: TRAINING INDIVIDUAL STOCK MODELS
+ðŸ·ï¸ Category: mega_cap_tech
+ðŸ“Š Stocks: ['AAPL', 'GOOGL', 'MSFT', 'AMZN', 'META']
   Training AAPL_1d...
-    ✅ Success (Accuracy: 38.71%)
+    âœ… Success (Accuracy: 38.71%)
 
-🎉 TRAINING COMPLETED SUCCESSFULLY
-📈 Total Models: 94
-✅ Successful: 94
-❌ Failed: 0
-🎯 Success Rate: 100.0%
-⏰ Duration: 2m 20s
+ðŸŽ‰ TRAINING COMPLETED SUCCESSFULLY
+ðŸ“ˆ Total Models: 94
+âœ… Successful: 94
+âŒ Failed: 0
+ðŸŽ¯ Success Rate: 100.0%
+â° Duration: 2m 20s
 
-📊 PERFORMANCE DISTRIBUTION:
-  🌟 Excellent (≥60%): 25
-  ✅ Good (≥55%): 18
-  ⚠️ Acceptable (≥45%): 38
-  ❌ Poor (<45%): 13
+ðŸ“Š PERFORMANCE DISTRIBUTION:
+  ðŸŒŸ Excellent (â‰¥60%): 25
+  âœ… Good (â‰¥55%): 18
+  âš ï¸ Acceptable (â‰¥45%): 38
+  âŒ Poor (<45%): 13
 
-💾 Summary saved: training_summary_20240820_104536.json
+ðŸ’¾ Summary saved: training_summary_20240820_104536.json
 ```
 
-### **✅ Model Verifications:**
+### **âœ… Model Verifications:**
 
 ```bash
-# 📁 Check Models with versioning
+# ðŸ“ Check Models with versioning
 ls Models/
 # Now shows versioned models:
 # universal_model_1d_v3fa2b1c9.pkl
 # AAPL_model_1mo_va8c3d2f1.pkl
 # (Version hash ensures unique identification)
 
-# 📊 Model validation with details
+# ðŸ“Š Model validation with details
 python TrainModel.py check
 # Shows each model with version and accuracy
 
-# 📈 Comprehensive summary
+# ðŸ“ˆ Comprehensive summary
 python TrainModel.py summary
 # Enhanced output:
 # ================================================================================
-# 📊 MODEL PORTFOLIO SUMMARY
+# ðŸ“Š MODEL PORTFOLIO SUMMARY
 # ================================================================================
 # Total Models: 94
 # Average Accuracy: 53.2%
 # Accuracy Range: 16.0% - 76.0%
 # Total Size: 245.3 MB
 #
-# 📈 Accuracy by Timeframe:
-#   1d      : 48.5% ± 9.2% (20 models)
-#   1w      : 52.3% ± 7.8% (20 models)
-#   1mo     : 50.1% ± 11.3% (20 models)
+# ðŸ“ˆ Accuracy by Timeframe:
+#   1d      : 48.5% Â± 9.2% (20 models)
+#   1w      : 52.3% Â± 7.8% (20 models)
+#   1mo     : 50.1% Â± 11.3% (20 models)
 #
-# 🏆 Top 10 Models:
+# ðŸ† Top 10 Models:
 #   MSFT     1mo  : 76.0% (v3fa2b1c9)
 #   JPM      1y   : 71.9% (va8c3d2f1)
 ```
 
-### **📈 Training Mode Comparison:**
+### **ðŸ“ˆ Training Mode Comparison:**
 
 |   Mode    | Timeframes | Models |  Duration  | Accuracy |      Features      |     Best For     |
 | :-------: | :--------: | :----: | :--------: | :------: | :----------------: | :--------------: |
@@ -582,7 +556,7 @@ python TrainModel.py summary
 | extended  |     6      |  ~55   | 45-60 min  |   ~54%   | Full v5.0 Features |    Production    |
 | complete  |     9      |  ~94   | 90-100 min |   ~55%   | Full v5.0 Features | Maximum coverage |
 
-### **🔧 Configuration Options:**
+### **ðŸ”§ Configuration Options:**
 
 ```bash
 # Customize training behavior
@@ -595,7 +569,7 @@ python TrainModel.py essential --no-validate --model-type random_forest
 python TrainModel.py cleanup --keep-models 10
 ```
 
-### **📊 Data Quality Monitoring:**
+### **ðŸ“Š Data Quality Monitoring:**
 
 ```bash
 # Quality scores are now tracked (0-100):
@@ -606,14 +580,14 @@ python TrainModel.py cleanup --keep-models 10
 # <40: Poor quality (logged as warning)
 
 # Issues detected and reported:
-# • Missing values > 5%
-# • Duplicate timestamps
-# • Data gaps
-# • Extreme price moves (>20%)
-# • High zero volume days (>10%)
+# â€¢ Missing values > 5%
+# â€¢ Duplicate timestamps
+# â€¢ Data gaps
+# â€¢ Extreme price moves (>20%)
+# â€¢ High zero volume days (>10%)
 ```
 
-### **🚀 Workflow Recommendations:**
+### **ðŸš€ Workflow Recommendations:**
 
 - Pre-Flight Check :
 
@@ -642,18 +616,18 @@ python TrainModel.py cleanup     # Weekly
 python TrainModel.py health      # Monthly
 ```
 
-### **💡 Pro Tips:**
+### **ðŸ’¡ Pro Tips:**
 
-- ✅ Always run with validation (default) for reliability.
-- 🔄 Automatic retry logic handles temporary API failures.
-- 📊 Data quality scores help identify problematic stocks.
-- 🏷️ Model versioning prevents accidental overwrites.
-- 🧹 Regular cleanup keeps storage optimized.
-- 📤 Export metadata for external analysis.
-- 🏥 Health checks prevent silent failures.
-- 📈 Performance categories help prioritize improvements.
+- âœ… Always run with validation (default) for reliability.
+- ðŸ”„ Automatic retry logic handles temporary API failures.
+- ðŸ“Š Data quality scores help identify problematic stocks.
+- ðŸ·ï¸ Model versioning prevents accidental overwrites.
+- ðŸ§¹ Regular cleanup keeps storage optimized.
+- ðŸ“¤ Export metadata for external analysis.
+- ðŸ¥ Health checks prevent silent failures.
+- ðŸ“ˆ Performance categories help prioritize improvements.
 
-### **🔍 Troubleshooting:**
+### **ðŸ” Troubleshooting:**
 
 ```bash
 # Check system health first
@@ -674,62 +648,61 @@ cat Performance/training_summary_latest.json | python -m json.tool
 
 ---
 
-## 💻 **Step 5: Frontend Setup (React/Next.js)**
+## ðŸ’» **Step 5: Frontend Setup (React / CRA + CRACO)**
 
-### **⚛️ Terminal 4 - Frontend:**
+The UI is Create React App (`react-scripts` 5) with CRACO, not Next.js. The API base is hardcoded as `http://localhost:8000/api` in `ui/src/App.jsx` â€” there is no `NEXT_PUBLIC_API_URL`.
+
+Port 3000 must be free (`craco.config.js` pins it). If another process holds 3000, the dev server will fail (R-FE-01).
+
+### **âš›ï¸ Terminal 4 - Frontend:**
 
 ```bash
-# 📂 Navigate to Frontend directory
-cd StockVibePredictor/Frontend
+# ðŸ“‚ Navigate to ui/ directory
+cd StockVibePredictor/ui
 
-# 📦 Install dependencies
+# ðŸ“¦ Install dependencies
 npm install
 
 # If you get errors, try:
 npm install --legacy-peer-deps
 
-# 🔐 Create .env.local file for API endpoint
-echo "NEXT_PUBLIC_API_URL=http://127.0.0.1:8000/api" > .env.local
-
-# 🚀 Start the development server
-npm run dev
-# or
+# ðŸš€ Start the development server
 npm start
 
-# ✅ You should see:
+# âœ… You should see:
 # Local: http://localhost:3000
 # ready - started server on 0.0.0.0:3000
 ```
 
 <div align="center">
 
-✅ **Frontend is running at:** http://localhost:3000
-⚠️ **KEEP THIS TERMINAL OPEN!**
+âœ… **Frontend is running at:** http://localhost:3000
+âš ï¸ **KEEP THIS TERMINAL OPEN!**
 
 </div>
 
 ---
 
-## 🧪 **Step 6: Test with Postman**
+## ðŸ§ª **Step 6: Test with Postman**
 
 <details>
-<summary><b>📮 Click to View Postman Setup</b></summary>
+<summary><b>ðŸ“® Click to View Postman Setup</b></summary>
 
-### **📥 Install & Setup Postman:**
+### **ðŸ“¥ Install & Setup Postman:**
 
 ```bash
 # Download Postman from: https://www.postman.com/downloads/
 # Or use web version: https://web.postman.co/
 ```
 
-### **📋 Import Endpoints to Postman:**
+### **ðŸ“‹ Import Endpoints to Postman:**
 
 1. Open Postman
-2. Click "Import" → "Raw text"
-3. Paste all endpoints from the Endpoints.txt file
-4. Click "Continue" → "Import"
+2. Click "Import" â†’ "Raw text"
+3. Import `postman/Collections/StockVibePredictor_API_v2.postman_collection.json`
+4. Click "Continue" â†’ "Import"
 
-### **🧪 Test Basic Endpoints:**
+### **ðŸ§ª Test Basic Endpoints:**
 
 ```bash
 # 1. First check system health
@@ -755,26 +728,26 @@ Body:
 
 ---
 
-## 🎯 **Step 7: Quick Verification Checklist**
+## ðŸŽ¯ **Step 7: Quick Verification Checklist**
 
 ```bash
-# ✅ Terminal 1 - Check Redis
+# âœ… Terminal 1 - Check Redis
 redis-cli ping
 # Expected: PONG
 
-# ✅ Terminal 2 - Check Django API
+# âœ… Terminal 2 - Check Django API
 curl http://127.0.0.1:8000/api/system/health/
 # Expected: {"status": "healthy", ...}
 
-# ✅ Terminal 3 - Check models exist
-ls Backend/Scripts/Models/*.pkl
+# âœ… Terminal 3 - Check models exist
+ls api/app/api/scripts/Models/*.pkl
 # Expected: List of .pkl files
 
-# ✅ Terminal 4 - Check Frontend
+# âœ… Terminal 4 - Check Frontend
 curl http://localhost:3000
 # Expected: HTML content
 
-# 🎯 Test prediction via curl
+# ðŸŽ¯ Test prediction via curl
 curl -X POST http://127.0.0.1:8000/api/predict/ \
      -H "Content-Type: application/json" \
      -d '{"ticker": "AAPL"}'
@@ -785,12 +758,12 @@ curl -X POST http://127.0.0.1:8000/api/predict/ \
 
 <div align="center">
 
-## 🛠️ **Troubleshooting Common Issues**
+## ðŸ› ï¸ **Troubleshooting Common Issues**
 
 </div>
 
 <details>
-<summary><b>⚠️ Click to View Solutions</b></summary>
+<summary><b>âš ï¸ Click to View Solutions</b></summary>
 
 ### **Issue 1: "Redis connection failed"**
 
@@ -804,7 +777,7 @@ redis-cli ping  # Test connection
 
 ```bash
 # Solution: Train models first
-cd Backend/Scripts
+cd api/app/api/scripts
 python TrainModel.py
 ```
 
@@ -828,7 +801,7 @@ taskkill /PID <PID> /F
 # You should see (venv) in terminal
 
 # Reinstall dependencies
-pip install -r requirements.txt
+pip install -r api/requirements.txt
 
 # For frontend:
 rm -rf node_modules package-lock.json
@@ -841,16 +814,16 @@ npm install
 
 <div align="center">
 
-## 📱 **Access Points Summary**
+## ðŸ“± **Access Points Summary**
 
-| Service               | URL                                  | Terminal   |
-| :-------------------- | :----------------------------------- | :--------- |
-| 🔥 **Redis**          | `localhost:6379`                     | Terminal 1 |
-| ⚙️ **Django Backend** | `http://127.0.0.1:8000`              | Terminal 2 |
-| 📊 **API Docs**       | `http://127.0.0.1:8000/api/`         | Terminal 2 |
-| 👤 **Django Admin**   | `http://127.0.0.1:8000/admin/`       | Terminal 2 |
-| 🎨 **Frontend App**   | `http://localhost:3000`              | Terminal 3 |
-| 📮 **Postman**        | Test endpoints from `Endpoints.json` | -          |
+| Service                 | URL                                                                     | Terminal   |
+| :---------------------- | :---------------------------------------------------------------------- | :--------- |
+| ðŸ”¥ **Redis**            | `localhost:6379`                                                        | Terminal 1 |
+| âš™ï¸ **Django Backend**   | `http://127.0.0.1:8000`                                                 | Terminal 2 |
+| ðŸ“Š **API Docs**         | `http://127.0.0.1:8000/api/`                                            | Terminal 2 |
+| ðŸ‘¤ **Django Admin**     | `http://127.0.0.1:8000/admin/`                                          | Terminal 2 |
+| ðŸŽ¨ **Frontend App**     | `http://localhost:3000`                                                 | Terminal 3 |
+| ðŸ“® **Postman / Newman** | `postman/Collections/StockVibePredictor_API_v2.postman_collection.json` | -          |
 
 </div>
 
@@ -858,12 +831,12 @@ npm install
 
 <div align="center">
 
-## 📂 **Regenerating Ignored Files (.gitignore)**
+## ðŸ“‚ **Regenerating Ignored Files (.gitignore)**
 
 </div>
 
 <details>
-<summary><b>📦 Click to View Ignored Files Guide</b></summary>
+<summary><b>ðŸ“¦ Click to View Ignored Files Guide</b></summary>
 
 Our `.gitignore` file keeps the repo clean by excluding files like `node_modules`, `venv`, and `stock_model.pkl`. When you clone the repo, you'll need to recreate these files locally.
 
@@ -875,13 +848,13 @@ Our `.gitignore` file keeps the repo clean by excluding files like `node_modules
 python -m venv venv
 source venv/bin/activate  # Mac/Linux
 venv\Scripts\activate     # Windows
-pip install -r requirements.txt
+pip install -r api/requirements.txt
 ```
 
 #### **`node_modules/`** - Node.js dependencies
 
 ```bash
-cd Frontend
+cd ui
 npm install
 ```
 
@@ -899,20 +872,20 @@ python TrainModel.py
 #### **`build/`, `dist/`** - React build output
 
 ```bash
-cd Frontend
+cd ui
 npm run build
 ```
 
 #### **`.env`** - Environment variables
 
 ```bash
-echo "SECRET_KEY=your-django-secret-key" > Backend/.env
+echo "SECRET_KEY=your-django-secret-key" > api/.env
 ```
 
 #### **`migrations/`** - Django migrations
 
 ```bash
-cd Backend
+cd api
 python manage.py makemigrations
 python manage.py migrate
 ```
@@ -920,7 +893,7 @@ python manage.py migrate
 #### **`*.sqlite3`, `*.db`** - Local database
 
 ```bash
-cd Backend
+cd api
 python manage.py migrate
 ```
 
@@ -930,33 +903,33 @@ python manage.py migrate
 
 <div align="center">
 
-## 🔄 **Daily Startup Sequence**
+## ðŸ”„ **Daily Startup Sequence**
 
 </div>
 
 ```bash
-# 🖥️ Terminal 1
+# ðŸ–¥ï¸ Terminal 1
 redis-server
 
-# ⚙️ Terminal 2
-cd StockVibePredictor/Backend
-source ../venv/bin/activate  # Mac/Linux
-python manage.py runserver
+# âš™ï¸ Terminal 2
+cd StockVibePredictor/api
+source .venv/bin/activate  # Mac/Linux â€” local baseline uses api/.venv (Task 08)
+python manage.py runserver 127.0.0.1:8000
 
-# 🧠 Terminal 3 (optional - for model updates)
-cd StockVibePredictor/Backend/Scripts
-python TrainModel.py daily
+# ðŸ§  Terminal 3 (optional)
+# Do not treat leftover TrainModel.py output as a verified training baseline.
+# Current predictions use import-generated fallback .pkl files (R-ML-02).
 
-# 🎨 Terminal 4
-cd StockVibePredictor/Frontend
-npm run dev
+# ðŸŽ¨ Terminal 4
+cd StockVibePredictor/ui
+npm start
 ```
 
 ---
 
 <div align="center">
 
-## 🛑 **Shutdown Sequence**
+## ðŸ›‘ **Shutdown Sequence**
 
 </div>
 
@@ -975,17 +948,17 @@ pkill -f node
 
 <div align="center">
 
-## ✅ **Success Indicators**
+## âœ… **Success Indicators**
 
 | Check              | Expected Result                           |
 | :----------------- | :---------------------------------------- |
-| ✅ Redis ping      | Returns `PONG`                            |
-| ✅ Django server   | Shows `Starting development server`       |
-| ✅ Frontend        | Shows `Compiled successfully!`            |
-| ✅ Health endpoint | Returns `{"status": "healthy"}`           |
-| ✅ Models list     | Shows at least one model                  |
-| ✅ Prediction test | Returns data for AAPL                     |
-| ✅ Browser         | Frontend loads at `http://localhost:3000` |
+| âœ… Redis ping      | Returns `PONG`                            |
+| âœ… Django server   | Shows `Starting development server`       |
+| âœ… Frontend        | Shows `Compiled successfully!`            |
+| âœ… Health endpoint | Returns `{"status": "healthy"}`           |
+| âœ… Models list     | Shows at least one model                  |
+| âœ… Prediction test | Returns data for AAPL                     |
+| âœ… Browser         | Frontend loads at `http://localhost:3000` |
 
 </div>
 
@@ -993,14 +966,14 @@ pkill -f node
 
 <div align="center">
 
-## 👥 **Team Collaboration Tips**
+## ðŸ‘¥ **Team Collaboration Tips**
 
 | Tip                       | Description                                                                          |
 | :------------------------ | :----------------------------------------------------------------------------------- |
-| **🔍 Verify Setup**       | After cloning, run `git status` to ensure ignored files don't appear                 |
-| **♻️ Regenerate Locally** | Each team member must recreate `venv`, `node_modules`, and `stock_model.pkl` locally |
-| **📦 Large Files**        | Use Git LFS for large model files if needed                                          |
-| **🔄 Consistency**        | Ensure all use same Python (3.8+) and Node.js (16+) versions                         |
+| **ðŸ” Verify Setup**       | After cloning, run `git status` to ensure ignored files don't appear                 |
+| **â™»ï¸ Regenerate Locally** | Each team member must recreate `venv`, `node_modules`, and `stock_model.pkl` locally |
+| **ðŸ“¦ Large Files**        | Use Git LFS for large model files if needed                                          |
+| **ðŸ”„ Consistency**        | Ensure all use same Python (3.8+) and Node.js (16+) versions                         |
 
 </div>
 
@@ -1008,29 +981,29 @@ pkill -f node
 
 <div align="center">
 
-## 📦 **How to Contribute to Project**
+## ðŸ“¦ **How to Contribute to Project**
 
 </div>
 
 <details>
-<summary><b>🚀 Click to View Contribution Guide</b></summary>
+<summary><b>ðŸš€ Click to View Contribution Guide</b></summary>
 
 ### **Steps to Upload to `Group` Branch**
 
-#### **1️⃣ Clone the Repository**
+#### **1ï¸âƒ£ Clone the Repository**
 
 ```bash
-git clone https://github.com/DibVibe/StockVibePredictor.git
+git clone https://github.com/Chanchalkumari123/StockVibePredictor.git
 cd StockVibePredictor
 ```
 
-#### **2️⃣ Fetch Latest Branches**
+#### **2ï¸âƒ£ Fetch Latest Branches**
 
 ```bash
 git fetch origin
 ```
 
-#### **3️⃣ Switch to `Group` Branch**
+#### **3ï¸âƒ£ Switch to `Group` Branch**
 
 ```bash
 git checkout Group
@@ -1038,25 +1011,25 @@ git checkout Group
 git checkout -b Group origin/Group
 ```
 
-#### **4️⃣ Add Your Files**
+#### **4ï¸âƒ£ Add Your Files**
 
 ```bash
 git add .
 ```
 
-#### **5️⃣ Commit Changes**
+#### **5ï¸âƒ£ Commit Changes**
 
 ```bash
 git commit -m "Add my feature to Group branch"
 ```
 
-#### **6️⃣ Push to Group Branch**
+#### **6ï¸âƒ£ Push to Group Branch**
 
 ```bash
 git push origin Group
 ```
 
-### **💡 Notes**
+### **ðŸ’¡ Notes**
 
 - This **will not** affect the `main` branch
 - Verify current branch: `git branch`
@@ -1068,41 +1041,43 @@ git push origin Group
 
 <div align="center">
 
-## 🧪 **ML Usage Guide**
+## ðŸ§ª **ML Usage Guide**
 
 </div>
 
 1. **Access Application:** Navigate to http://localhost:3000
 2. **Enter Stock Symbol:** Input a valid ticker (e.g., AAPL, TSLA, GOOGL)
 3. **View Analysis:** The application displays:
-   - 📊 Historical price charts
-   - 📈 Technical indicators
-   - 🔮 Next-day prediction (Up/Down)
-   - 📊 Confidence metrics
+   - ðŸ“Š Historical price charts
+   - ðŸ“ˆ Technical indicators
+   - ðŸ”® Next-day prediction (Up/Down)
+   - ðŸ“Š Confidence metrics
 
 ---
 
 <div align="center">
 
-## 🎯 **API Endpoints**
+## ðŸŽ¯ **API Endpoints**
 
-| Method   | Endpoint               | Description                |
-| :------- | :--------------------- | :------------------------- |
-| **POST** | `/api/predict/`        | Get stock prediction       |
-| **GET**  | `/api/stock/{ticker}/` | Retrieve stock data        |
-| **GET**  | `/api/health/`         | Health check               |
-| **GET**  | `/api/models/list/`    | List available models      |
-| **POST** | `/api/predict/multi/`  | Multi-timeframe prediction |
+| Method   | Endpoint                            | Description                | Notes                                                              |
+| :------- | :---------------------------------- | :------------------------- | :----------------------------------------------------------------- |
+| **POST** | `/api/predict/multi-timeframe/`     | Multi-timeframe prediction | Alias: `/api/predict/multi/`. Currently served by fallback models. |
+| **POST** | `/api/predict/batch/`               | Batch predictions          |                                                                    |
+| **GET**  | `/api/models/list/`                 | List models                | May include generated fallback `.pkl` files.                       |
+| **GET**  | `/api/market/chart/<ticker>/`       | Chart data                 | Alias: `/api/chart/<ticker>/`. Live yfinance.                      |
+| **GET**  | `/api/company/<ticker>/essentials/` | Company essentials         | Live yfinance.                                                     |
+| **GET**  | `/api/system/health/`               | Health check               |                                                                    |
+| **POST** | `/api/trading/real/`                | Real trade                 | **Stub / not live execution.**                                     |
 
 </div>
 
-> 📚 **For Complete Endpoints Guide → `Docs/API-Endpoints.json`**
+> Source of truth for routes: [`api/app/StockPredict/urls.py`](api/app/StockPredict/urls.py). Newman collection: [`postman/Collections/StockVibePredictor_API_v2.postman_collection.json`](postman/Collections/StockVibePredictor_API_v2.postman_collection.json). `docs/API.md` is UNVERIFIED historical documentation. The duplicate `docs/API-Endpoints.json` was removed in Task 05.
 
 ---
 
 <div align="center">
 
-## ❌ **Common Issues and Fixes**
+## âŒ **Common Issues and Fixes**
 
 | Issue                    | Solution                                   |
 | :----------------------- | :----------------------------------------- |
@@ -1117,12 +1092,14 @@ git push origin Group
 
 <div align="center">
 
-## ✨ **Deployment (OPTIONAL)**
+## âœ¨ **Deployment (PLANNED / UNVERIFIED)**
+
+There is **no** Dockerfile, docker-compose, GitHub Actions workflow, Heroku, or Vercel config in this repository. The commands below are leftover college-era notes, not a working deploy path.
 
 </div>
 
 <details>
-<summary><b>🚀 Click to View Deployment Guide</b></summary>
+<summary><b>ðŸš€ Click to View Deployment Guide</b></summary>
 
 ### **Backend (Heroku):**
 
@@ -1147,12 +1124,12 @@ Assign one member to handle deployment and test the live app
 
 <div align="center">
 
-## 🚀 **Running the App**
+## ðŸš€ **Running the App**
 
 | Service            | URL                                |
 | :----------------- | :--------------------------------- |
-| 🔌 **Backend API** | http://localhost:8000/api/predict/ |
-| 🌐 **Frontend UI** | http://localhost:3000              |
+| ðŸ”Œ **Backend API** | http://localhost:8000/api/predict/ |
+| ðŸŒ **Frontend UI** | http://localhost:3000              |
 
 </div>
 
@@ -1160,22 +1137,22 @@ Assign one member to handle deployment and test the live app
 
 <div align="center">
 
-## 🧪 **Usage**
+## ðŸ§ª **Usage**
 
 </div>
 
 1. Open the frontend in your browser
 2. Enter a stock ticker (like `TSLA`, `GOOGL`, `AAPL`)
 3. The app will:
-   - 📊 Fetch real-time historical prices
-   - 📈 Display a chart
-   - 🤖 Predict if the stock will go **Up** or **Down** tomorrow
+   - ðŸ“Š Fetch real-time historical prices
+   - ðŸ“ˆ Display a chart
+   - ðŸ¤– Predict if the stock will go **Up** or **Down** tomorrow
 
 ---
 
 <div align="center">
 
-## 🧭 **Roadmap**
+## ðŸ§­ **Roadmap**
 
 </div>
 
@@ -1189,15 +1166,15 @@ Assign one member to handle deployment and test the live app
 
 <div align="center">
 
-## 🔮 **Future Improvements**
+## ðŸ”® **Future Improvements**
 
 | Feature                    | Description                              |
 | :------------------------- | :--------------------------------------- |
-| 📊 **Confidence Scores**   | Add ML prediction confidence metrics     |
-| 📈 **Parallel Processing** | Support multiple stocks simultaneously   |
-| 🧠 **Advanced Indicators** | Include MACD, Bollinger Bands, etc.      |
-| ☁️ **Cloud Storage**       | Save and track predictions over time     |
-| 🔐 **Authentication**      | Add user login & personalized dashboards |
+| ðŸ“Š **Confidence Scores**   | Add ML prediction confidence metrics     |
+| ðŸ“ˆ **Parallel Processing** | Support multiple stocks simultaneously   |
+| ðŸ§  **Advanced Indicators** | Include MACD, Bollinger Bands, etc.      |
+| â˜ï¸ **Cloud Storage**       | Save and track predictions over time     |
+| ðŸ” **Authentication**      | Add user login & personalized dashboards |
 
 </div>
 
@@ -1205,28 +1182,28 @@ Assign one member to handle deployment and test the live app
 
 <div align="center">
 
-## 📖 **Support**
+## ðŸ“– **Support**
 
 </div>
 
 For issues and questions:
 
-- 🐛 Create an issue on GitHub
-- 📚 Check existing documentation
-- 📝 Review API logs for error details
+- ðŸ› Create an issue on GitHub
+- ðŸ“š Check existing documentation
+- ðŸ“ Review API logs for error details
 
 ---
 
 <div align="center">
 
-## 🧾 **License**
+## ðŸ§¾ **License**
 
 </div>
 
 <div align="center">
 
-This project is licensed under the **MIT License**<br>
-Feel free to fork, remix, and use — just don't forget to credit 😎
+Metadata and badges claim **MIT**, but **no `LICENSE` file exists in the repository**.<br>
+Treat the license as unverified until a file is added.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
@@ -1236,7 +1213,7 @@ Feel free to fork, remix, and use — just don't forget to credit 😎
 
 <div align="center">
 
-## 🎉 **Acknowledgments** 🎉
+## ðŸŽ‰ **Acknowledgments** ðŸŽ‰
 
 </div>
 
@@ -1244,10 +1221,10 @@ Feel free to fork, remix, and use — just don't forget to credit 😎
 
 | Thanks To                     | For                      |
 | :---------------------------- | :----------------------- |
-| 📊 **Yahoo Finance**          | Providing market data    |
-| 🧠 **Scikit-learn Community** | Machine learning tools   |
-| ⚙️ **Django Community**       | Excellent framework      |
-| ⚛️ **React Community**        | Amazing frontend library |
+| ðŸ“Š **Yahoo Finance**          | Providing market data    |
+| ðŸ§  **Scikit-learn Community** | Machine learning tools   |
+| âš™ï¸ **Django Community**       | Excellent framework      |
+| âš›ï¸ **React Community**        | Amazing frontend library |
 
 </div>
 
@@ -1257,7 +1234,7 @@ Feel free to fork, remix, and use — just don't forget to credit 😎
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer" alt="footer" />
 
-## ⚠️ **DISCLAIMER** ⚠️
+## âš ï¸ **DISCLAIMER** âš ï¸
 
 <p align="center">
 This application is for educational and research purposes only.<br/>
@@ -1268,9 +1245,9 @@ financial professionals before making investment choices.
 
 ---
 
-### **Made with 💖 Passion, deployed with 🎯 Precision**
+### **Made with ðŸ’– Passion, deployed with ðŸŽ¯ Precision**
 
-### **and maintained with 💪 stubborn Optimism**
+### **and maintained with ðŸ’ª stubborn Optimism**
 
 <br/>
 
@@ -1278,8 +1255,9 @@ financial professionals before making investment choices.
 
 <br/>
 
-**© 2025 StockVibePredictor | All Rights Reserved**
+**Â© 2025 StockVibePredictor | All Rights Reserved**
 
 </div>
 
 ---
+

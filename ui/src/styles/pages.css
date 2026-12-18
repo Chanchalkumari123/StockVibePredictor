@@ -1,0 +1,645 @@
+/*
+ * ══════════════════════════════════════════════════════════════════════
+ * Page-level styles — dashboard grids, tables, tabs, stock header
+ * ══════════════════════════════════════════════════════════════════════
+ */
+
+/* ─── Dashboard index grid ─── */
+.sv-index-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: var(--sv-space-4);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sv-index-grid > li {
+  list-style: none;
+  margin: 0;
+  min-width: 0;
+}
+
+.sv-index-tile {
+  display: block;
+  padding: var(--sv-space-4);
+  background: var(--sv-bg-raised);
+  border: 1px solid var(--sv-border);
+  border-radius: var(--sv-radius-md);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color var(--sv-transition), background var(--sv-transition);
+}
+
+.sv-index-tile:hover {
+  border-color: var(--sv-border-strong);
+  background: var(--sv-surface-hover);
+  text-decoration: none;
+}
+
+/* ─── Two-column card row ─── */
+.sv-two-col {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: var(--sv-space-6);
+  margin-top: var(--sv-space-6);
+}
+
+/* ─── Pulse grid (metric rows) ─── */
+.sv-pulse-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--sv-space-5);
+}
+
+/* ─── Watchlist rows ─── */
+.sv-watch-row-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sv-space-2);
+}
+
+.sv-watch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sv-space-4);
+  padding: var(--sv-space-3) var(--sv-space-4);
+  background: var(--sv-bg-raised);
+  border: 1px solid var(--sv-border);
+  border-radius: var(--sv-radius-md);
+}
+
+.sv-watch-row-link {
+  display: flex;
+  align-items: center;
+  gap: var(--sv-space-4);
+  flex: 1;
+  color: inherit;
+  text-decoration: none;
+  min-width: 0;
+}
+
+.sv-watch-row-link:hover {
+  text-decoration: none;
+}
+
+.sv-watch-symbol {
+  font-weight: 600;
+  color: var(--sv-text-primary);
+  min-width: 72px;
+}
+
+.sv-watch-meta {
+  font-size: 0.8125rem;
+  color: var(--sv-text-muted);
+}
+
+/* ─── Watchlist add form ─── */
+.sv-watch-add-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sv-space-3);
+}
+
+.sv-watch-add-row {
+  display: flex;
+  gap: var(--sv-space-3);
+}
+
+.sv-watch-add-row .sv-search-input {
+  flex: 1;
+  padding-left: var(--sv-space-4);
+}
+
+/* ─── Markets table ─── */
+.sv-table-wrap {
+  overflow-x: auto; /* tables scroll, pages don't */
+}
+
+.sv-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.sv-table th {
+  text-align: left;
+  padding: var(--sv-space-3) var(--sv-space-4);
+  font: var(--sv-text-caption);
+  color: var(--sv-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid var(--sv-border);
+  white-space: nowrap;
+}
+
+.sv-table td {
+  padding: var(--sv-space-3) var(--sv-space-4);
+  border-bottom: 1px solid var(--sv-border);
+  color: var(--sv-text-secondary);
+}
+
+.sv-table tbody tr:hover {
+  background: var(--sv-surface-hover);
+}
+
+.sv-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ─── Stock analysis header ─── */
+.sv-stock-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--sv-space-6);
+  flex-wrap: wrap;
+}
+
+.sv-stock-pricing {
+  display: flex;
+  align-items: baseline;
+  gap: var(--sv-space-3);
+}
+
+.sv-stock-price {
+  font: var(--sv-text-numeric-lg);
+  color: var(--sv-text-primary);
+}
+
+/* ─── Timeframe pills ─── */
+.sv-tf-row {
+  display: flex;
+  gap: var(--sv-space-2);
+  margin-top: var(--sv-space-4);
+  flex-wrap: wrap;
+}
+
+.sv-tf-btn {
+  padding: var(--sv-space-1) var(--sv-space-3);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--sv-text-secondary);
+  border: 1px solid var(--sv-border);
+  border-radius: var(--sv-radius-full);
+  background: transparent;
+  transition: all var(--sv-transition);
+}
+
+.sv-tf-btn:hover {
+  color: var(--sv-text-primary);
+  border-color: var(--sv-border-strong);
+}
+
+.sv-tf-btn.active {
+  color: var(--sv-accent-hover);
+  border-color: var(--sv-accent);
+  background: var(--sv-accent-subtle);
+}
+
+/* ─── Analysis tabs ─── */
+.sv-tabs {
+  display: flex;
+  gap: var(--sv-space-1);
+  border-bottom: 1px solid var(--sv-border);
+  overflow-x: auto;
+}
+
+.sv-tab-btn {
+  padding: var(--sv-space-3) var(--sv-space-4);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--sv-text-muted);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  white-space: nowrap;
+  transition: color var(--sv-transition), border-color var(--sv-transition);
+}
+
+.sv-tab-btn:hover {
+  color: var(--sv-text-primary);
+}
+
+.sv-tab-btn.active {
+  color: var(--sv-text-primary);
+  border-bottom-color: var(--sv-accent);
+}
+
+/* ─── Analysis stacking ─── */
+.sv-analysis-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sv-space-4);
+}
+
+/* ─── Technical metrics grid ─── */
+.sv-tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: var(--sv-space-5);
+}
+
+/* ─── Reused legacy component skinning (token-based, nested in shell) ─── */
+
+.sv-card .stock-chart-container,
+.sv-card .prediction-result,
+.sv-card .company-essentials {
+  background: transparent;
+  box-shadow: none;
+  margin: 0;
+  border-radius: 0;
+  animation: none;
+  overflow: visible;
+  color: var(--sv-text-secondary);
+}
+
+.sv-card .chart-header,
+.sv-card .prediction-header {
+  background: transparent;
+  padding: 0 0 var(--sv-space-5);
+  color: var(--sv-text-primary);
+  text-align: left;
+}
+
+.sv-card .chart-title,
+.sv-card .prediction-header h2,
+.sv-card .overall-summary h3,
+.sv-card .consensus-view h4,
+.sv-card .essentials-header h2,
+.sv-card .company-title h2 {
+  margin: 0;
+  font: var(--sv-text-subheading);
+  color: var(--sv-text-primary);
+  text-align: left;
+}
+
+.sv-card .prediction-summary,
+.sv-card .chart-info p,
+.sv-card .summary-disclaimer {
+  color: var(--sv-text-muted);
+  font-size: 0.8125rem;
+}
+
+.sv-card .price-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: var(--sv-space-3);
+}
+
+.sv-card .stat-item {
+  background: var(--sv-bg-raised);
+  border: 1px solid var(--sv-border);
+  border-radius: var(--sv-radius-md);
+  padding: var(--sv-space-3) var(--sv-space-4);
+  text-align: left;
+  backdrop-filter: none;
+  transition: none;
+}
+
+.sv-card .stat-item:hover {
+  transform: none;
+}
+
+.sv-card .stat-label {
+  color: var(--sv-text-muted);
+  font: var(--sv-text-caption);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.sv-card .stat-value,
+.sv-card .current-price .stat-value {
+  color: var(--sv-text-primary);
+  font: var(--sv-text-numeric);
+}
+
+.sv-card .price-change.positive .stat-value {
+  color: var(--sv-positive);
+}
+
+.sv-card .price-change.negative .stat-value {
+  color: var(--sv-negative);
+}
+
+.sv-card .charts-grid {
+  padding: 0;
+  gap: var(--sv-space-4);
+}
+
+.sv-card .chart-wrapper {
+  background: var(--sv-bg-raised);
+  border: 1px solid var(--sv-border);
+  border-radius: var(--sv-radius-md);
+  box-shadow: none;
+  height: 320px;
+  padding: var(--sv-space-4);
+}
+
+.sv-card .chart-wrapper:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.sv-card .price-chart,
+.sv-card .volume-chart {
+  border-left: none;
+}
+
+.sv-card .chart-info {
+  background: transparent;
+  border-top: 1px solid var(--sv-border);
+  padding: var(--sv-space-4) 0 0;
+  text-align: left;
+}
+
+.sv-card .predictions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--sv-space-4);
+  margin-bottom: var(--sv-space-6);
+}
+
+.sv-card .prediction-card {
+  background: var(--sv-bg-raised);
+  border: 1px solid var(--sv-border);
+  border-radius: var(--sv-radius-md);
+  padding: var(--sv-space-4);
+  box-shadow: none;
+}
+
+.sv-card .prediction-card:hover,
+.sv-card .prediction-card::before {
+  transform: none;
+  box-shadow: none;
+  background: none;
+  height: auto;
+}
+
+.sv-card .card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--sv-space-4);
+  padding-bottom: var(--sv-space-3);
+  border-bottom: 1px solid var(--sv-border);
+}
+
+.sv-card .timeframe-title {
+  margin: 0;
+  font: var(--sv-text-subheading);
+  color: var(--sv-text-primary);
+}
+
+.sv-card .model-badge {
+  font: var(--sv-text-caption);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px var(--sv-space-2);
+  border-radius: var(--sv-radius-full);
+  border: 1px solid var(--sv-border);
+  background: var(--sv-surface);
+  color: var(--sv-text-muted);
+}
+
+.sv-card .prediction-main {
+  background: transparent;
+  box-shadow: none;
+  color: inherit;
+  padding: 0;
+  margin-bottom: var(--sv-space-4);
+  display: block;
+  text-align: left;
+}
+
+.sv-card .prediction-icon,
+.sv-card .direction-icon {
+  animation: none;
+  font-size: 1rem;
+}
+
+.sv-card .direction-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sv-space-2);
+  padding: var(--sv-space-2) var(--sv-space-3);
+  border-radius: var(--sv-radius-md);
+  font-weight: 600;
+  box-shadow: none;
+}
+
+.sv-card .direction-indicator.up {
+  background: var(--sv-positive-subtle);
+  color: var(--sv-positive);
+}
+
+.sv-card .direction-indicator.down {
+  background: var(--sv-negative-subtle);
+  color: var(--sv-negative);
+}
+
+.sv-card .confidence-label,
+.sv-card .price-row .label {
+  color: var(--sv-text-muted);
+  font-size: 0.75rem;
+}
+
+.sv-card .confidence-bar {
+  background: var(--sv-border);
+  height: 6px;
+}
+
+.sv-card .confidence-fill.high {
+  background: var(--sv-positive);
+}
+
+.sv-card .confidence-fill.medium {
+  background: var(--sv-warning);
+}
+
+.sv-card .confidence-fill.low {
+  background: var(--sv-negative);
+}
+
+.sv-card .prediction-details {
+  display: block;
+  margin-bottom: 0;
+  border-top: 1px solid var(--sv-border);
+  padding-top: var(--sv-space-3);
+}
+
+.sv-card .price-row {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sv-space-3);
+  padding: var(--sv-space-1) 0;
+}
+
+.sv-card .price-row .value,
+.sv-card .price-row .value.positive,
+.sv-card .price-row .value.negative {
+  font-family: var(--sv-font-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--sv-text-primary);
+}
+
+.sv-card .price-row .value.positive {
+  color: var(--sv-positive);
+}
+
+.sv-card .price-row .value.negative {
+  color: var(--sv-negative);
+}
+
+.sv-card .accuracy-badge {
+  display: inline-block;
+  margin-top: var(--sv-space-3);
+  padding: 2px var(--sv-space-3);
+  font: var(--sv-text-caption);
+  color: var(--sv-text-muted);
+  background: var(--sv-surface);
+  border: 1px solid var(--sv-border);
+  border-radius: var(--sv-radius-full);
+}
+
+.sv-card .overall-summary,
+.sv-card .consensus-view {
+  background: var(--sv-bg-raised);
+  border: 1px solid var(--sv-border);
+  border-radius: var(--sv-radius-md);
+  padding: var(--sv-space-4);
+  margin: var(--sv-space-4) 0 0;
+  text-align: left;
+  box-shadow: none;
+}
+
+.sv-card .overall-recommendation {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--sv-space-2);
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--sv-text-primary);
+  font: var(--sv-text-subheading);
+}
+
+.sv-card .summary-details,
+.sv-card .consensus-label,
+.sv-card .consensus-legend {
+  color: var(--sv-text-muted);
+  font-size: 0.8125rem;
+}
+
+.sv-card .consensus-bar {
+  display: flex;
+  height: 6px;
+  border-radius: var(--sv-radius-full);
+  overflow: hidden;
+  background: var(--sv-border);
+  margin: var(--sv-space-2) 0;
+}
+
+.sv-card .bullish-portion {
+  background: var(--sv-positive);
+}
+
+.sv-card .bearish-portion {
+  background: var(--sv-negative);
+}
+
+.sv-card .essentials-header {
+  border-bottom: 1px solid var(--sv-border);
+  margin-bottom: var(--sv-space-5);
+  padding-bottom: var(--sv-space-4);
+}
+
+.sv-card .company-title h3,
+.sv-card .essential-item label,
+.sv-card .metric-item label,
+.sv-card .last-updated {
+  color: var(--sv-text-muted);
+}
+
+.sv-card .current-price .price,
+.sv-card .essential-item .value,
+.sv-card .metric-item .value {
+  color: var(--sv-text-primary);
+}
+
+.sv-card .essential-item,
+.sv-card .metric-item,
+.sv-card .price-stat,
+.sv-card .additional-metrics,
+.sv-card .price-summary,
+.sv-card .company-info-summary {
+  background: var(--sv-bg-raised);
+  border: 1px solid var(--sv-border);
+  box-shadow: none;
+  color: var(--sv-text-secondary);
+}
+
+.sv-card .essential-item:hover,
+.sv-card .metric-item:hover {
+  background: var(--sv-surface-hover);
+  transform: none;
+  border-color: var(--sv-border-strong);
+}
+
+.sv-card .price-change.positive {
+  background: var(--sv-positive-subtle);
+  color: var(--sv-positive);
+}
+
+.sv-card .price-change.negative {
+  background: var(--sv-negative-subtle);
+  color: var(--sv-negative);
+}
+
+.sv-card .sentiment-panel,
+.sv-card .risk-panel {
+  color: var(--sv-text-secondary);
+}
+
+.sv-card .sentiment-panel h3,
+.sv-card .risk-panel h3,
+.sv-card .sentiment-factors h5,
+.sv-card .risk-factors h5,
+.sv-card .risk-mitigation h5 {
+  color: var(--sv-text-primary);
+  font: var(--sv-text-subheading);
+}
+
+.sv-card .panel-header {
+  cursor: default;
+}
+
+.sv-table th:nth-child(n + 2),
+.sv-table td:nth-child(n + 2) {
+  text-align: right;
+}
+
+.sv-table th:last-child,
+.sv-table td:last-child {
+  text-align: right;
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+  .sv-index-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  }
+
+  .sv-two-col {
+    grid-template-columns: 1fr;
+    gap: var(--sv-space-4);
+  }
+
+  .sv-stock-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

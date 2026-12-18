@@ -1,32 +1,37 @@
-# Authors
+﻿# Authors & Contributors
 
-## Lead Developer & Project Owner
+## Current Repository Owner & Maintainer
+
+**Chanchal Kumari**
+
+- GitHub: [@Chanchalkumari123](https://github.com/Chanchalkumari123)
+- Role: Current Repository Owner, Maintainer
+- Contributions: Repository maintenance, project setup, local environment configuration, testing and documentation updates.
+
+## Original Creator & Contributor
 
 **Dibakar**
 
-- GitHub: [@Dibakar](https://github.com/ThisIsDibakar)
-- Email: `dibvibe.dev@gmail.com`
-- Role: Creator, Lead Developer, Maintainer
-- Contributions: Project architecture, ML models, Backend API, Frontend design
+- GitHub: [@ThisIsDibakar](https://github.com/ThisIsDibakar)
+- Role: Original Creator and Initial Project Contributor
+- Contributions: Original project architecture, initial implementation and project development.
 
 ## Project Information
 
-- **Created:** August 2025
-- **Location:** India
-- **Institution:** Your University/Company (if applicable)
+- **Project:** StockVibePredictor
+- **Original Creation:** August 2025
 
 ## Technologies Used
 
 - **Backend:** Django, Django REST Framework
-- **Frontend:** React, Next.js
+- **Frontend:** React
 - **ML/AI:** scikit-learn, yfinance, pandas
-- **Database:** Redis (cache), SQLite/PostgreSQL
-- **Deployment:** Docker, AWS/Heroku (planned)
+- **Database:** SQLite / PostgreSQL (configuration dependent)
 
 ## Acknowledgments
 
-Special thanks to all open-source contributors whose libraries made this project possible.
+Special thanks to the original contributors and the open-source community whose libraries and tools support this project.
 
 ---
 
-© 2025 Dibakar. All Rights Reserved.
+Copyright © 2026 StockVibePredictor Contributors.

@@ -160,6 +160,8 @@ lerna-debug.log*
 # Build outputs
 Frontend/build/
 Frontend/dist/
+ui/build/
+ui/dist/
 frontend/build/
 frontend/dist/
 client/build/
@@ -439,7 +441,7 @@ allure-results/
 allure-report/
 
 # API Testing
-Postman/Tests/results/
+postman/Scripts/results/
 postman/environments/*_local.json
 postman/environments/*_secrets.json
 newman/
@@ -504,6 +506,24 @@ StockTradingData/
 TradingHistory/
 UserPortfolios/
 BacktestResults/
+
+# ==============================================================================
+# TASK 01 — REPOSITORY HYGIENE (untracked 2026-10-06)
+# ==============================================================================
+
+# Runtime and training logs — generated artifacts, not source.
+# Backend settings.py LOGGING writes to api/app/api/logs/StockPredict.log (moved from api/Logs/ in Task 07;
+# originally Backend/Logs/); tracking these makes every server run dirty the working tree. Untracked in Task 01.
+Backend/Logs/
+api/Logs/
+api/app/api/logs/
+*.log
+logs/
+log/
+
+# OS / local environment noise (untracked in Task 01)
+.DS_Store
+.gitconfig
 
 # Development databases
 development.db
@@ -592,3 +612,9 @@ public/
 # 3. Use .gitkeep files to track empty directories ...
 # 4. Consider using git-secret or git-crypt for sensitive files that must be tracked ...
 ################################################################################
+
+# Keep frontend lockfile and public assets
+!ui/package-lock.json
+!ui/public/
+
+!ui/public/**
